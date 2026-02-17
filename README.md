@@ -1,2 +1,5 @@
 # pdf
-Apuntes y archivos en PDF
+
+Apuntes y archivos
+
+En formato PDF descargable
